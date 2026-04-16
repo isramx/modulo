@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Portafolio por módulos</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.modulo {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  background: #2d89ef;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.contenido {
+  display: none;
+  margin-top: 10px;
+}
+
+a {
+  display: block;
+  margin: 5px 0;
+  color: #2d89ef;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📚 Mis Módulos</h1>
+
+<div class="modulo">
+  <h2>Módulo 1</h2>
+  <button onclick="toggle('m1')">Ver archivos</button>
+  <div id="m1" class="contenido">
+    <a href="https://drive.google.com/drive/u/1/folders/1ZHLOM-rdDsIhXO4j_-YzqHsLpq8j6oAY" download>Actividad 1</a>
+  </div>
+</div>
+
+<div class="modulo">
+  <h2>Módulo 2</h2>
+  <button onclick="toggle('m2')">Ver archivos</button>
+  <div id="m2" class="contenido">
+    <a href="https://drive.google.com/drive/u/1/folders/1QYxVhcJV5MNretnOp2roKc53xrlBsnN7" download>Tarea 1</a>
+  </div>
+</div>
+
+<div class="modulo">
+  <h2>Módulo 3</h2>
+  <button onclick="toggle('m3')">Ver archivos</button>
+  <div id="m3" class="contenido">
+    <a href="https://drive.google.com/drive/u/1/folders/1t_5NI17QIYONcmjpQta4wnx9acvswzyb" download>Proyecto</a>
+  </div>
+</div>
+
+<script>
+function toggle(id) {
+  const div = document.getElementById(id);
+  div.style.display = div.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
